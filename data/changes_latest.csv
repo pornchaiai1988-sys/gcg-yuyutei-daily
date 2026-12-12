@@ -1,103 +1,141 @@
 ﻿change,source_set,card_number,rarity,name_jp,old,new,source_url,old_stock_text,stock_text,observed_at_bangkok
-STOCK,EB01,EB01-042,LR+,サイコ・ハロ （EX）(パラレル),3 点,4 点,https://yuyu-tei.jp/sell/gcg/card/eb01/10054,3 点,4 点,2026-12-11T08:04:53+07:00
-STOCK,GD01,GD01-024,LR,ウイングガンダムゼロ,◯,8 点,https://yuyu-tei.jp/sell/gcg/card/gd01/10031,◯,8 点,2026-12-11T08:04:53+07:00
-STOCK,GD01,GD01-047,R+,シャンブロ(パラレル),4 点,3 点,https://yuyu-tei.jp/sell/gcg/card/gd01/10062,4 点,3 点,2026-12-11T08:04:53+07:00
-STOCK,GD01,GD01-008,U,ガンタンク(GD01収録),◯,5 点,https://yuyu-tei.jp/sell/gcg/card/gd01/10014,◯,5 点,2026-12-11T08:04:53+07:00
-STOCK,GD01,GD01-018,C,リゼル(GD01収録),◯,3 点,https://yuyu-tei.jp/sell/gcg/card/gd01/10024,◯,3 点,2026-12-11T08:04:53+07:00
-STOCK,GD02,GD02-055,LR+,ガンダム・グシオンリベイク(パラレル),4 点,×,https://yuyu-tei.jp/sell/gcg/card/gd02/10073,4 点,×,2026-12-11T08:04:53+07:00
-STOCK,GD02,GD02-070,LR+,ガンダム・キマリス(パラレル),3 点,1 点,https://yuyu-tei.jp/sell/gcg/card/gd02/10092,3 点,1 点,2026-12-11T08:04:53+07:00
-PRICE,GD02,GD02-001,LR,サイコ・ガンダム,120,180,https://yuyu-tei.jp/sell/gcg/card/gd02/10001,◯,◯,2026-12-11T08:04:53+07:00
-PRICE,GD02,GD02-020,LR,エルメス,180,220,https://yuyu-tei.jp/sell/gcg/card/gd02/10024,◯,◯,2026-12-11T08:04:53+07:00
-STOCK,GD02,GD02-055,LR,ガンダム・グシオンリベイク,3 点,4 点,https://yuyu-tei.jp/sell/gcg/card/gd02/10072,3 点,4 点,2026-12-11T08:04:53+07:00
-STOCK,GD02,GD02-070,LR,ガンダム・キマリス,7 点,5 点,https://yuyu-tei.jp/sell/gcg/card/gd02/10091,7 点,5 点,2026-12-11T08:04:53+07:00
-STOCK,GD03,GD03-035,LR+,GFreD(パラレル),×,1 点,https://yuyu-tei.jp/sell/gcg/card/gd03/10048,×,1 点,2026-12-11T08:04:53+07:00
-STOCK,GD03,GD03-105,R+,ブリッジクルー(パラレル),×,1 点,https://yuyu-tei.jp/sell/gcg/card/gd03/10136,×,1 点,2026-12-11T08:04:53+07:00
-PRICE,GD04,GD04-001,LR,ガンダム,180,220,https://yuyu-tei.jp/sell/gcg/card/gd04/10001,◯,◯,2026-12-11T08:04:53+07:00
-STOCK,GD04,GD04-017,LR,ジオング,7 点,3 点,https://yuyu-tei.jp/sell/gcg/card/gd04/10022,7 点,3 点,2026-12-11T08:04:53+07:00
-PRICE,GD04,GD04-068,R+,シルヴァ・バレト(パラレル),8980,9980,https://yuyu-tei.jp/sell/gcg/card/gd04/10090,×,4 点,2026-12-11T08:04:53+07:00
-STOCK,GD04,GD04-093,R+,レイ・ザ・バレル(パラレル),1 点,×,https://yuyu-tei.jp/sell/gcg/card/gd04/10120,1 点,×,2026-12-11T08:04:53+07:00
-STOCK,GD04,GD04-068,R,シルヴァ・バレト,×,◯,https://yuyu-tei.jp/sell/gcg/card/gd04/10089,×,◯,2026-12-11T08:04:53+07:00
-STOCK,GD05,GD05-001,LR+,V2ガンダム(パラレル),7 点,8 点,https://yuyu-tei.jp/sell/gcg/card/gd05/10002,7 点,8 点,2026-12-11T08:04:53+07:00
-STOCK,GD05,GD05-017,LR+,νガンダム(パラレル),1 点,×,https://yuyu-tei.jp/sell/gcg/card/gd05/10025,1 点,×,2026-12-11T08:04:53+07:00
-STOCK,GD05,GD05-018,LR+,ガンダム・キャリバーン(パラレル),4 点,5 点,https://yuyu-tei.jp/sell/gcg/card/gd05/10028,4 点,5 点,2026-12-11T08:04:53+07:00
-STOCK,GD05,GD05-034,LR+,ガイアガンダム(パラレル),5 点,2 点,https://yuyu-tei.jp/sell/gcg/card/gd05/10051,5 点,2 点,2026-12-11T08:04:53+07:00
-STOCK,GD05,GD05-049,LR+,サザビー(パラレル),×,3 点,https://yuyu-tei.jp/sell/gcg/card/gd05/10072,×,3 点,2026-12-11T08:04:53+07:00
-STOCK,GD05,GD05-066,LR+,シャイニングガンダム(パラレル),1 点,2 点,https://yuyu-tei.jp/sell/gcg/card/gd05/10098,1 点,2 点,2026-12-11T08:04:53+07:00
-STOCK,GD05,GD05-066,LR,シャイニングガンダム,8 点,◯,https://yuyu-tei.jp/sell/gcg/card/gd05/10097,8 点,◯,2026-12-11T08:04:53+07:00
-STOCK,GD05,GD05-004,R+,アカツキ（オオワシ）(パラレル),4 点,6 点,https://yuyu-tei.jp/sell/gcg/card/gd05/10009,4 点,6 点,2026-12-11T08:04:53+07:00
-STOCK,GD05,GD05-006,R+,ハシュマル(パラレル),10 点,6 点,https://yuyu-tei.jp/sell/gcg/card/gd05/10013,10 点,6 点,2026-12-11T08:04:53+07:00
-STOCK,GD05,GD05-020,R+,νガンダム(パラレル),3 点,1 点,https://yuyu-tei.jp/sell/gcg/card/gd05/10031,3 点,1 点,2026-12-11T08:04:53+07:00
-STOCK,GD05,GD05-037,R+,デストロイガンダム(パラレル),7 点,6 点,https://yuyu-tei.jp/sell/gcg/card/gd05/10057,7 点,6 点,2026-12-11T08:04:53+07:00
-STOCK,GD05,GD05-055,R+,デスティニーガンダム(パラレル),1 点,2 点,https://yuyu-tei.jp/sell/gcg/card/gd05/10084,1 点,2 点,2026-12-11T08:04:53+07:00
-STOCK,GD05,GD05-085,R+,アムロ・レイ(パラレル),6 点,5 点,https://yuyu-tei.jp/sell/gcg/card/gd05/10125,6 点,5 点,2026-12-11T08:04:53+07:00
-STOCK,GD05,GD05-090,R+,ステラ・ルーシェ(パラレル),1 点,×,https://yuyu-tei.jp/sell/gcg/card/gd05/10132,1 点,×,2026-12-11T08:04:53+07:00
-STOCK,GD05,GD05-093,R+,シャア・アズナブル(パラレル),6 点,7 点,https://yuyu-tei.jp/sell/gcg/card/gd05/10136,6 点,7 点,2026-12-11T08:04:53+07:00
-STOCK,GD05,GD05-106,R+,惹かれ合う心(パラレル),4 点,5 点,https://yuyu-tei.jp/sell/gcg/card/gd05/10153,4 点,5 点,2026-12-11T08:04:53+07:00
-STOCK,GD05,GD05-081,R,キラ・ヤマト,9 点,◯,https://yuyu-tei.jp/sell/gcg/card/gd05/10119,9 点,◯,2026-12-11T08:04:53+07:00
-STOCK,GD05,GD05-129,R,アクシズ,9 点,10 点,https://yuyu-tei.jp/sell/gcg/card/gd05/10178,9 点,10 点,2026-12-11T08:04:53+07:00
-STOCK,GD05,GD05-025,LK,デミバーディング(パラレル),1 点,×,https://yuyu-tei.jp/sell/gcg/card/gd05/10038,1 点,×,2026-12-11T08:04:53+07:00
-STOCK,GD05,GD05-059,LK,ガンダム・バルバトスルプス(パラレル),10 点,9 点,https://yuyu-tei.jp/sell/gcg/card/gd05/10089,10 点,9 点,2026-12-11T08:04:53+07:00
-STOCK,PROMO_GD10,GD02-003,R+,ガンダムMk-II（ティターンズ仕様）(パラレル)(ショップバトル2025 SEASON2 優勝者パック),1 点,×,https://yuyu-tei.jp/sell/gcg/card/promo-gd10/10023,1 点,×,2026-12-11T08:04:53+07:00
-STOCK,PROMO_GD10,GD03-005,R,クシャトリヤ・ベッセルング(ショップバトル2026 SEASON3 参加者パック),2 点,1 点,https://yuyu-tei.jp/sell/gcg/card/promo-gd10/10102,2 点,1 点,2026-12-11T08:04:53+07:00
-PRICE,PROMO_GD10,GD05-019,R,リ・ガズィ(ショップバトル2026 SEASON4　参加者パック),220,320,https://yuyu-tei.jp/sell/gcg/card/promo-gd10/10138,◯,◯,2026-12-11T08:04:53+07:00
-PRICE,PROMO_GD10,GD05-069,R,ガンダムマックスター(ショップバトル2026 SEASON4　参加者パック),220,320,https://yuyu-tei.jp/sell/gcg/card/promo-gd10/10140,◯,◯,2026-12-11T08:04:53+07:00
-STOCK,PROMO_GD10,GD05-100,U,カトル・ラバーバ・ウィナー(WORLD CHAMPIONSHIPS 26-27 参加賞パック Vol.2),3 点,×,https://yuyu-tei.jp/sell/gcg/card/promo-gd10/10144,3 点,×,2026-12-11T08:04:53+07:00
-PRICE,PROMO_GD10,GD05-111,U,機体奪取(ショップバトル2026 SEASON4　参加者パック),1280,1480,https://yuyu-tei.jp/sell/gcg/card/promo-gd10/10146,◯,◯,2026-12-11T08:04:53+07:00
-STOCK,PROMO_GD10,GD05-120,U,シャイニングフィンガー(新弾限定戦[GD05] 参加記念品),◯,7 点,https://yuyu-tei.jp/sell/gcg/card/promo-gd10/10115,◯,7 点,2026-12-11T08:04:53+07:00
-STOCK,PROMO_ST20,ST06-002,C,GQuuuuuuX（オメガ・サイコミュ起動時）(10枚まで入れ替えOK！スタートデッキカスタムバトル！),2 点,4 点,https://yuyu-tei.jp/sell/gcg/card/promo-st20/10020,2 点,4 点,2026-12-11T08:04:53+07:00
-STOCK,PROMO_ST20,ST06-009,C,アマテ・ユズリハ（マチュ）(10枚まで入れ替えOK！スタートデッキカスタムバトル！),×,2 点,https://yuyu-tei.jp/sell/gcg/card/promo-st20/10021,×,2 点,2026-12-11T08:04:53+07:00
-STOCK,RP100,RP-044,P,リソース(シン＆インパルスガンダム),8 点,9 点,https://yuyu-tei.jp/sell/gcg/card/rp-100/10044,8 点,9 点,2026-12-11T08:04:53+07:00
-STOCK,RP100,RP-045,P,リソース(エゥーゴ),×,6 点,https://yuyu-tei.jp/sell/gcg/card/rp-100/10057,×,6 点,2026-12-11T08:04:53+07:00
-STOCK,RP100,RP-047,P,リソース(ティターンズ),9 点,◯,https://yuyu-tei.jp/sell/gcg/card/rp-100/10059,9 点,◯,2026-12-11T08:04:53+07:00
-STOCK,RP100,RP-048,P,リソース(サイクロプス隊),×,6 点,https://yuyu-tei.jp/sell/gcg/card/rp-100/10060,×,6 点,2026-12-11T08:04:53+07:00
-STOCK,RP100,RP-057,P,リソース(カミーユ＆Zガンダム),◯,10 点,https://yuyu-tei.jp/sell/gcg/card/rp-100/10045,◯,10 点,2026-12-11T08:04:53+07:00
-STOCK,SC01,GD02-055,LR,ガンダム・グシオンリベイク(SC01収録)(ノーマル仕様),◯,3 点,https://yuyu-tei.jp/sell/gcg/card/sc01/10040,◯,3 点,2026-12-11T08:04:53+07:00
-STOCK,SC01,ST01-010,C,アムロ・レイ(SC01収録),7 点,×,https://yuyu-tei.jp/sell/gcg/card/sc01/10002,7 点,×,2026-12-11T08:04:53+07:00
-STOCK,ST01,ST01-002,C+,ガンダム（MA形態）(パラレル)(ST01収録),2 点,1 点,https://yuyu-tei.jp/sell/gcg/card/st01/10004,2 点,1 点,2026-12-11T08:04:53+07:00
-STOCK,ST01,ST01-010,C,アムロ・レイ(ST01収録),1 点,×,https://yuyu-tei.jp/sell/gcg/card/st01/10019,1 点,×,2026-12-11T08:04:53+07:00
-STOCK,ST02,ST02-016,C,コルシカ基地,7 点,5 点,https://yuyu-tei.jp/sell/gcg/card/st02/10031,7 点,5 点,2026-12-11T08:04:53+07:00
-STOCK,ST03,ST03-007,C+,ザクI(パラレル)(ST03収録),1 点,×,https://yuyu-tei.jp/sell/gcg/card/st03/10014,1 点,×,2026-12-11T08:04:53+07:00
-STOCK,ST08,ST08-014,C,ヴァリアント,2 点,1 点,https://yuyu-tei.jp/sell/gcg/card/st08/10029,2 点,1 点,2026-12-11T08:04:53+07:00
-PRICE,ST09,ST09-001,LR,インパルスガンダム,320,420,https://yuyu-tei.jp/sell/gcg/card/st09/10008,◯,◯,2026-12-11T08:04:53+07:00
-STOCK,ST09,GD01-118,U,溢れる慈愛(ST09収録),2 点,6 点,https://yuyu-tei.jp/sell/gcg/card/st09/10031,2 点,6 点,2026-12-11T08:04:53+07:00
-STOCK,ST12,ST12-002,C+,シャイニングガンダム(パラレル),1 点,×,https://yuyu-tei.jp/sell/gcg/card/st12/10004,1 点,×,2026-12-11T08:04:53+07:00
-STOCK,ST13,ST13-012,C,スレッタ・マーキュリー,9 点,5 点,https://yuyu-tei.jp/sell/gcg/card/st13/10023,9 点,5 点,2026-12-11T08:04:53+07:00
-PRICE,GD06,GD06-002,LR++,インフィニットジャスティスガンダム(パラレル),69800,59800,https://yuyu-tei.jp/sell/gcg/card/gd06/10005,1 点,1 点,2026-12-11T08:04:53+07:00
-PRICE,GD06,GD06-001,LR+,ガンダム試作1号機フルバーニアン(パラレル),1780,1480,https://yuyu-tei.jp/sell/gcg/card/gd06/10002,3 点,4 点,2026-12-11T08:04:53+07:00
-PRICE,GD06,GD06-002,LR+,インフィニットジャスティスガンダム(パラレル),3980,4980,https://yuyu-tei.jp/sell/gcg/card/gd06/10004,×,3 点,2026-12-11T08:04:53+07:00
-STOCK,GD06,GD06-003,LR+,GQuuuuuuX（オメガ・サイコミュ開放時）(パラレル),1 点,3 点,https://yuyu-tei.jp/sell/gcg/card/gd06/10007,1 点,3 点,2026-12-11T08:04:53+07:00
-STOCK,GD06,GD06-018,LR+,キュベレイMk-II（エルピー・プル専用）(パラレル),2 点,×,https://yuyu-tei.jp/sell/gcg/card/gd06/10027,2 点,×,2026-12-11T08:04:53+07:00
-PRICE,GD06,GD06-019,LR+,ターンX(パラレル),2480,1980,https://yuyu-tei.jp/sell/gcg/card/gd06/10029,8 点,8 点,2026-12-11T08:04:53+07:00
-PRICE,GD06,GD06-033,LR+,ΖΖガンダム(パラレル),7980,6980,https://yuyu-tei.jp/sell/gcg/card/gd06/10048,4 点,4 点,2026-12-11T08:04:53+07:00
-PRICE,GD06,GD06-034,LR+,ガンダム・バエル(パラレル),2980,2480,https://yuyu-tei.jp/sell/gcg/card/gd06/10050,4 点,4 点,2026-12-11T08:04:53+07:00
-PRICE,GD06,GD06-050,LR+,レジェンドガンダム(パラレル),1980,1780,https://yuyu-tei.jp/sell/gcg/card/gd06/10074,3 点,3 点,2026-12-11T08:04:53+07:00
-STOCK,GD06,GD06-051,LR+,GFreD(パラレル),4 点,2 点,https://yuyu-tei.jp/sell/gcg/card/gd06/10076,4 点,2 点,2026-12-11T08:04:53+07:00
-STOCK,GD06,GD06-003,LR,GQuuuuuuX（オメガ・サイコミュ開放時）,×,◯,https://yuyu-tei.jp/sell/gcg/card/gd06/10006,×,◯,2026-12-11T08:04:53+07:00
-PRICE,GD06,GD06-034,LR,ガンダム・バエル,420,320,https://yuyu-tei.jp/sell/gcg/card/gd06/10049,◯,◯,2026-12-11T08:04:53+07:00
-PRICE,GD06,GD06-051,LR,GFreD,320,220,https://yuyu-tei.jp/sell/gcg/card/gd06/10075,◯,◯,2026-12-11T08:04:53+07:00
-STOCK,GD06,GD06-064,LR,アルトロンガンダム（EW版）,5 点,◯,https://yuyu-tei.jp/sell/gcg/card/gd06/10093,5 点,◯,2026-12-11T08:04:53+07:00
-STOCK,GD06,GD06-035,R+,Ζガンダム(パラレル),4 点,3 点,https://yuyu-tei.jp/sell/gcg/card/gd06/10053,4 点,3 点,2026-12-11T08:04:53+07:00
-PRICE,GD06,GD06-038,R+,ガンダム・キマリスヴィダール(パラレル),980,780,https://yuyu-tei.jp/sell/gcg/card/gd06/10059,6 点,6 点,2026-12-11T08:04:53+07:00
-STOCK,GD06,GD06-052,R+,ヴァル・ヴァロ(パラレル),1 点,2 点,https://yuyu-tei.jp/sell/gcg/card/gd06/10078,1 点,2 点,2026-12-11T08:04:53+07:00
-PRICE,GD06,GD06-053,R+,エグザベ専用ギャン（ハクジ装備）（GQ）(パラレル),1280,1480,https://yuyu-tei.jp/sell/gcg/card/gd06/10080,×,×,2026-12-11T08:04:53+07:00
-PRICE,GD06,GD06-066,R+,ガンダムシュピーゲル(パラレル),780,680,https://yuyu-tei.jp/sell/gcg/card/gd06/10098,7 点,7 点,2026-12-11T08:04:53+07:00
-PRICE,GD06,GD06-088,R+,ジュドー・アーシタ(パラレル),1780,1480,https://yuyu-tei.jp/sell/gcg/card/gd06/10128,5 点,5 点,2026-12-11T08:04:53+07:00
-PRICE,GD06,GD06-093,R+,アナベル・ガトー(パラレル),980,780,https://yuyu-tei.jp/sell/gcg/card/gd06/10134,8 点,8 点,2026-12-11T08:04:53+07:00
-STOCK,GD06,GD06-097,R+,ハリー・オード(パラレル),2 点,3 点,https://yuyu-tei.jp/sell/gcg/card/gd06/10140,2 点,3 点,2026-12-11T08:04:53+07:00
-PRICE,GD06,GD06-053,R,エグザベ専用ギャン（ハクジ装備）（GQ）,220,320,https://yuyu-tei.jp/sell/gcg/card/gd06/10079,3 点,7 点,2026-12-11T08:04:53+07:00
-STOCK,GD06,GD06-081,R,アマテ・ユズリハ（マチュ）,5 点,10 点,https://yuyu-tei.jp/sell/gcg/card/gd06/10118,5 点,10 点,2026-12-11T08:04:53+07:00
-STOCK,GD06,GD06-084,R,エルピー・プル,5 点,9 点,https://yuyu-tei.jp/sell/gcg/card/gd06/10122,5 点,9 点,2026-12-11T08:04:53+07:00
-PRICE,GD06,GD06-094,R,ニャアン,180,120,https://yuyu-tei.jp/sell/gcg/card/gd06/10135,◯,◯,2026-12-11T08:04:53+07:00
-PRICE,GD06,GD06-097,R,ハリー・オード,500,420,https://yuyu-tei.jp/sell/gcg/card/gd06/10139,◯,◯,2026-12-11T08:04:53+07:00
-STOCK,GD06,GD06-101,R,ガンダムが言ってる,4 点,◯,https://yuyu-tei.jp/sell/gcg/card/gd06/10144,4 点,◯,2026-12-11T08:04:53+07:00
-PRICE,GD06,GD06-110,R,家族愛,680,580,https://yuyu-tei.jp/sell/gcg/card/gd06/10154,◯,◯,2026-12-11T08:04:53+07:00
-PRICE,GD06,GD06-077,C,キャノン・イルフート,180,120,https://yuyu-tei.jp/sell/gcg/card/gd06/10113,◯,◯,2026-12-11T08:04:53+07:00
-STOCK,GD06,GD05-129,SP,アクシズ(パラレル),×,1 点,https://yuyu-tei.jp/sell/gcg/card/gd06/10181,×,1 点,2026-12-11T08:04:53+07:00
-STOCK,GD06,GD06-006,LK,GQuuuuuuX（オメガ・サイコミュ起動時）(パラレル),7 点,6 点,https://yuyu-tei.jp/sell/gcg/card/gd06/10013,7 点,6 点,2026-12-11T08:04:53+07:00
-STOCK,GD06,GD06-029,LK,キュベレイMk-II（エルピー・プル専用）(パラレル),2 点,×,https://yuyu-tei.jp/sell/gcg/card/gd06/10043,2 点,×,2026-12-11T08:04:53+07:00
-STOCK,GD06,GD06-036,LK,ガンダム・ヴィダール(パラレル),3 点,5 点,https://yuyu-tei.jp/sell/gcg/card/gd06/10055,3 点,5 点,2026-12-11T08:04:53+07:00
-STOCK,GD06,GD06-037,LK,レギンレイズ・ジュリア(パラレル),7 点,8 点,https://yuyu-tei.jp/sell/gcg/card/gd06/10057,7 点,8 点,2026-12-11T08:04:53+07:00
-STOCK,GD06,GD06-070,LK,イーゲル(パラレル),7 点,10 点,https://yuyu-tei.jp/sell/gcg/card/gd06/10105,7 点,10 点,2026-12-11T08:04:53+07:00
-STOCK,RETO,R-016,C+,リソース(パラレル),×,1 点,https://yuyu-tei.jp/sell/gcg/card/reto/10047,×,1 点,2026-12-11T08:04:53+07:00
-STOCK,RETO,R-018,C+,リソース(パラレル),4 点,5 点,https://yuyu-tei.jp/sell/gcg/card/reto/10051,4 点,5 点,2026-12-11T08:04:53+07:00
-STOCK,RETO,T-004,C,リーオー,×,1 点,https://yuyu-tei.jp/sell/gcg/card/reto/10007,×,1 点,2026-12-11T08:04:53+07:00
+STOCK,EB01,EB01-021,LR+,ビルドストライクガンダム（フルパッケージ）（EX）(パラレル),2 点,1 点,https://yuyu-tei.jp/sell/gcg/card/eb01/10028,2 点,1 点,2026-12-12T08:04:40+07:00
+STOCK,EB01,EB01-041,LR+,ストライクフリーダムガンダム（EX）(パラレル),2 点,1 点,https://yuyu-tei.jp/sell/gcg/card/eb01/10052,2 点,1 点,2026-12-12T08:04:40+07:00
+STOCK,EB01,EB01-054,C,ギャプランTR-5［フライルー］1号機,5 点,3 点,https://yuyu-tei.jp/sell/gcg/card/eb01/10070,5 点,3 点,2026-12-12T08:04:40+07:00
+PRICE,GD01,GD01-001,LR++,ガンダム(パラレル),79800,69800,https://yuyu-tei.jp/sell/gcg/card/gd01/10003,1 点,1 点,2026-12-12T08:04:40+07:00
+PRICE,GD01,GD01-067,LR++,ガンダム・エアリアル（改修型）(パラレル),39800,34800,https://yuyu-tei.jp/sell/gcg/card/gd01/10087,1 点,1 点,2026-12-12T08:04:40+07:00
+PRICE,GD01,GD01-001,LR+,ガンダム(パラレル),980,780,https://yuyu-tei.jp/sell/gcg/card/gd01/10002,3 点,3 点,2026-12-12T08:04:40+07:00
+PRICE,GD01,GD01-002,LR+,ユニコーンガンダム（デストロイモード）(パラレル),1280,980,https://yuyu-tei.jp/sell/gcg/card/gd01/10005,4 点,4 点,2026-12-12T08:04:40+07:00
+STOCK,GD01,GD01-024,LR+,ウイングガンダムゼロ(パラレル),×,3 点,https://yuyu-tei.jp/sell/gcg/card/gd01/10032,×,3 点,2026-12-12T08:04:40+07:00
+PRICE,GD01,GD01-025,LR+,ガンダムデスサイズ(パラレル),1280,980,https://yuyu-tei.jp/sell/gcg/card/gd01/10034,5 点,9 点,2026-12-12T08:04:40+07:00
+PRICE,GD01,GD01-044,LR+,クシャトリヤ(パラレル),3480,2980,https://yuyu-tei.jp/sell/gcg/card/gd01/10056,3 点,3 点,2026-12-12T08:04:40+07:00
+PRICE,GD01,GD01-045,LR,デュエルガンダム アサルトシュラウド,220,120,https://yuyu-tei.jp/sell/gcg/card/gd01/10057,◯,◯,2026-12-12T08:04:40+07:00
+STOCK,GD01,GD01-029,R+,シェンロンガンダム(パラレル),×,3 点,https://yuyu-tei.jp/sell/gcg/card/gd01/10040,×,3 点,2026-12-12T08:04:40+07:00
+PRICE,GD01,GD01-090,R+,デュオ・マックスウェル(パラレル),680,580,https://yuyu-tei.jp/sell/gcg/card/gd01/10114,6 点,10 点,2026-12-12T08:04:40+07:00
+PRICE,GD01,GD01-117,R+,魔女と花嫁(パラレル)(GD01収録),1280,980,https://yuyu-tei.jp/sell/gcg/card/gd01/10147,3 点,3 点,2026-12-12T08:04:40+07:00
+PRICE,GD01,GD01-026,R,ザクII（シャア・アズナブル機）(GD01収録),120,80,https://yuyu-tei.jp/sell/gcg/card/gd01/10035,◯,◯,2026-12-12T08:04:40+07:00
+PRICE,GD01,GD01-071,R,ガンダム・ファラクト,120,80,https://yuyu-tei.jp/sell/gcg/card/gd01/10092,◯,◯,2026-12-12T08:04:40+07:00
+PRICE,GD01,GD01-030,U,リック・ドム(GD01収録),120,180,https://yuyu-tei.jp/sell/gcg/card/gd01/10041,×,×,2026-12-12T08:04:40+07:00
+PRICE,GD02,GD02-038,LR++,GQuuuuuuX（オメガ・サイコミュ起動時）(パラレル),29800,24800,https://yuyu-tei.jp/sell/gcg/card/gd02/10050,1 点,1 点,2026-12-12T08:04:40+07:00
+PRICE,GD02,GD02-054,LR++,ガンダム・バルバトス（第1形態）(パラレル),49800,39800,https://yuyu-tei.jp/sell/gcg/card/gd02/10071,2 点,2 点,2026-12-12T08:04:40+07:00
+PRICE,GD02,GD02-001,LR+,サイコ・ガンダム(パラレル),780,680,https://yuyu-tei.jp/sell/gcg/card/gd02/10002,1 点,1 点,2026-12-12T08:04:40+07:00
+PRICE,GD02,GD02-002,LR+,ガンダムエピオン(パラレル),2980,2480,https://yuyu-tei.jp/sell/gcg/card/gd02/10004,3 点,2 点,2026-12-12T08:04:40+07:00
+PRICE,GD02,GD02-021,LR+,ガンダムAGE-1 ノーマル(パラレル),980,780,https://yuyu-tei.jp/sell/gcg/card/gd02/10027,5 点,5 点,2026-12-12T08:04:40+07:00
+PRICE,GD02,GD02-036,LR+,キュベレイ(パラレル),1480,1280,https://yuyu-tei.jp/sell/gcg/card/gd02/10045,3 点,3 点,2026-12-12T08:04:40+07:00
+PRICE,GD02,GD02-038,LR+,GQuuuuuuX（オメガ・サイコミュ起動時）(パラレル),680,580,https://yuyu-tei.jp/sell/gcg/card/gd02/10049,◯,◯,2026-12-12T08:04:40+07:00
+PRICE,GD02,GD02-053,LR+,ガンダムX(パラレル),1480,1280,https://yuyu-tei.jp/sell/gcg/card/gd02/10068,5 点,4 点,2026-12-12T08:04:40+07:00
+PRICE,GD02,GD02-069,LR+,Zガンダム(パラレル),1280,980,https://yuyu-tei.jp/sell/gcg/card/gd02/10090,6 点,6 点,2026-12-12T08:04:40+07:00
+PRICE,GD02,GD02-002,LR,ガンダムエピオン,420,320,https://yuyu-tei.jp/sell/gcg/card/gd02/10003,◯,◯,2026-12-12T08:04:40+07:00
+PRICE,GD02,GD02-054,LR,ガンダム・バルバトス（第1形態）,2980,2480,https://yuyu-tei.jp/sell/gcg/card/gd02/10069,◯,◯,2026-12-12T08:04:40+07:00
+PRICE,GD02,GD02-005,R+,トールギス(パラレル),980,780,https://yuyu-tei.jp/sell/gcg/card/gd02/10009,2 点,2 点,2026-12-12T08:04:40+07:00
+PRICE,GD02,GD02-024,R+,赤いガンダム(パラレル),580,500,https://yuyu-tei.jp/sell/gcg/card/gd02/10032,7 点,7 点,2026-12-12T08:04:40+07:00
+PRICE,GD02,GD02-072,R+,百式(パラレル),980,780,https://yuyu-tei.jp/sell/gcg/card/gd02/10095,4 点,4 点,2026-12-12T08:04:40+07:00
+PRICE,GD02,GD02-085,R+,フォウ・ムラサメ(パラレル),780,680,https://yuyu-tei.jp/sell/gcg/card/gd02/10110,4 点,4 点,2026-12-12T08:04:40+07:00
+PRICE,GD02,GD02-088,R+,フリット・アスノ(パラレル),980,780,https://yuyu-tei.jp/sell/gcg/card/gd02/10114,7 点,7 点,2026-12-12T08:04:40+07:00
+PRICE,GD02,GD02-091,R+,ハマーン・カーン(パラレル),1480,1280,https://yuyu-tei.jp/sell/gcg/card/gd02/10118,2 点,2 点,2026-12-12T08:04:40+07:00
+PRICE,GD02,GD02-094,R+,ガロード・ラン＆ティファ・アディール(パラレル),1980,1780,https://yuyu-tei.jp/sell/gcg/card/gd02/10122,7 点,7 点,2026-12-12T08:04:40+07:00
+PRICE,GD02,GD02-107,R+,オールレンジ攻撃(パラレル),780,680,https://yuyu-tei.jp/sell/gcg/card/gd02/10139,5 点,5 点,2026-12-12T08:04:40+07:00
+PRICE,GD02,GD02-129,R+,アーガマ(パラレル),1980,1780,https://yuyu-tei.jp/sell/gcg/card/gd02/10164,9 点,9 点,2026-12-12T08:04:40+07:00
+PRICE,GD02,GD02-129,R,アーガマ,580,500,https://yuyu-tei.jp/sell/gcg/card/gd02/10163,◯,◯,2026-12-12T08:04:40+07:00
+PRICE,GD02,GD02-079,C,リック・ディアス,320,220,https://yuyu-tei.jp/sell/gcg/card/gd02/10103,◯,◯,2026-12-12T08:04:40+07:00
+PRICE,GD03,GD03-017,LR++,ケンプファー(パラレル),29800,24800,https://yuyu-tei.jp/sell/gcg/card/gd03/10023,2 点,2 点,2026-12-12T08:04:40+07:00
+PRICE,GD03,GD03-001,LR+,ガンダムNT-1(パラレル),1980,1780,https://yuyu-tei.jp/sell/gcg/card/gd03/10002,3 点,3 点,2026-12-12T08:04:40+07:00
+PRICE,GD03,GD03-017,LR+,ケンプファー(パラレル),980,780,https://yuyu-tei.jp/sell/gcg/card/gd03/10022,2 点,2 点,2026-12-12T08:04:40+07:00
+STOCK,GD03,GD03-018,LR+,アルトロンガンダム(パラレル),×,1 点,https://yuyu-tei.jp/sell/gcg/card/gd03/10025,×,1 点,2026-12-12T08:04:40+07:00
+PRICE,GD03,GD03-049,LR+,ガンダムエクシア（トランザム）(パラレル),2480,1980,https://yuyu-tei.jp/sell/gcg/card/gd03/10066,2 点,2 点,2026-12-12T08:04:40+07:00
+PRICE,GD03,GD03-050,LR+,ガンダム・バルバトスルプス(パラレル),4980,3980,https://yuyu-tei.jp/sell/gcg/card/gd03/10068,5 点,5 点,2026-12-12T08:04:40+07:00
+PRICE,GD03,GD03-001,LR,ガンダムNT-1,1280,980,https://yuyu-tei.jp/sell/gcg/card/gd03/10001,8 点,8 点,2026-12-12T08:04:40+07:00
+STOCK,GD03,GD03-018,LR,アルトロンガンダム,4 点,3 点,https://yuyu-tei.jp/sell/gcg/card/gd03/10024,4 点,3 点,2026-12-12T08:04:40+07:00
+PRICE,GD03,GD03-050,LR,ガンダム・バルバトスルプス,680,580,https://yuyu-tei.jp/sell/gcg/card/gd03/10067,◯,◯,2026-12-12T08:04:40+07:00
+PRICE,GD03,GD03-022,R+,ガンダムキュリオス(パラレル),500,420,https://yuyu-tei.jp/sell/gcg/card/gd03/10032,5 点,5 点,2026-12-12T08:04:40+07:00
+PRICE,GD03,GD03-037,R+,ベルティゴ(パラレル),500,420,https://yuyu-tei.jp/sell/gcg/card/gd03/10053,3 点,3 点,2026-12-12T08:04:40+07:00
+PRICE,GD03,GD03-088,R+,アセム・アスノ(パラレル),1480,1280,https://yuyu-tei.jp/sell/gcg/card/gd03/10114,1 点,1 点,2026-12-12T08:04:40+07:00
+PRICE,GD03,GD03-091,R+,ラウ・ル・クルーゼ(パラレル),1480,1280,https://yuyu-tei.jp/sell/gcg/card/gd03/10118,1 点,1 点,2026-12-12T08:04:40+07:00
+PRICE,GD03,GD03-098,R+,グラハム・エーカー(パラレル),980,780,https://yuyu-tei.jp/sell/gcg/card/gd03/10127,4 点,4 点,2026-12-12T08:04:40+07:00
+PRICE,GD03,GD03-114,R+,決意の眼差し(パラレル),1280,980,https://yuyu-tei.jp/sell/gcg/card/gd03/10147,9 点,9 点,2026-12-12T08:04:40+07:00
+PRICE,GD03,GD03-101,R,旺盛な好奇心,180,120,https://yuyu-tei.jp/sell/gcg/card/gd03/10130,◯,◯,2026-12-12T08:04:40+07:00
+STOCK,GD03,GD03-125,U,ピースミリオン,◯,8 点,https://yuyu-tei.jp/sell/gcg/card/gd03/10159,◯,8 点,2026-12-12T08:04:40+07:00
+PRICE,GD03,GD01-100,SP,覚悟の表れ(パラレル),5980,4980,https://yuyu-tei.jp/sell/gcg/card/gd03/10167,2 点,1 点,2026-12-12T08:04:40+07:00
+STOCK,GD03,GD01-107,SP,ファーストコンタクト(パラレル),×,4 点,https://yuyu-tei.jp/sell/gcg/card/gd03/10168,×,4 点,2026-12-12T08:04:40+07:00
+PRICE,GD03,GD01-111,SP,エースの戦い(パラレル),7980,6980,https://yuyu-tei.jp/sell/gcg/card/gd03/10169,×,×,2026-12-12T08:04:40+07:00
+PRICE,GD03,ST05-014,SP,致命の一撃(パラレル),6980,5980,https://yuyu-tei.jp/sell/gcg/card/gd03/10173,×,×,2026-12-12T08:04:40+07:00
+PRICE,GD04,GD04-050,LR++,デスティニーガンダム(パラレル),108000,89800,https://yuyu-tei.jp/sell/gcg/card/gd04/10067,1 点,1 点,2026-12-12T08:04:40+07:00
+PRICE,GD04,GD04-001,LR+,ガンダム(パラレル),980,780,https://yuyu-tei.jp/sell/gcg/card/gd04/10002,5 点,5 点,2026-12-12T08:04:40+07:00
+PRICE,GD04,GD04-018,LR+,ガンダム・ファラクト(パラレル),580,500,https://yuyu-tei.jp/sell/gcg/card/gd04/10026,4 点,3 点,2026-12-12T08:04:40+07:00
+PRICE,GD04,GD04-033,LR+,ネオ・ジオング(パラレル),2980,2480,https://yuyu-tei.jp/sell/gcg/card/gd04/10044,3 点,3 点,2026-12-12T08:04:40+07:00
+PRICE,GD04,GD04-067,LR+,∀ガンダム(パラレル),1480,1280,https://yuyu-tei.jp/sell/gcg/card/gd04/10088,2 点,2 点,2026-12-12T08:04:40+07:00
+PRICE,GD04,GD04-002,LR,ペーネロペー（フライト・フォーム）,180,220,https://yuyu-tei.jp/sell/gcg/card/gd04/10003,◯,◯,2026-12-12T08:04:40+07:00
+PRICE,GD04,GD04-003,LR,Vガンダム,680,580,https://yuyu-tei.jp/sell/gcg/card/gd04/10005,◯,◯,2026-12-12T08:04:40+07:00
+PRICE,GD04,GD04-033,LR,ネオ・ジオング,780,680,https://yuyu-tei.jp/sell/gcg/card/gd04/10043,◯,◯,2026-12-12T08:04:40+07:00
+STOCK,GD04,GD04-034,LR,ガンダムキュリオス,7 点,10 点,https://yuyu-tei.jp/sell/gcg/card/gd04/10045,7 点,10 点,2026-12-12T08:04:40+07:00
+PRICE,GD04,GD04-049,LR,ガンダムDX,320,220,https://yuyu-tei.jp/sell/gcg/card/gd04/10063,◯,◯,2026-12-12T08:04:40+07:00
+STOCK,GD04,GD04-050,LR,デスティニーガンダム,10 点,◯,https://yuyu-tei.jp/sell/gcg/card/gd04/10065,10 点,◯,2026-12-12T08:04:40+07:00
+PRICE,GD04,GD04-006,R+,Vダッシュガンダム(パラレル),1480,1280,https://yuyu-tei.jp/sell/gcg/card/gd04/10010,2 点,2 点,2026-12-12T08:04:40+07:00
+PRICE,GD04,GD04-021,R+,ガンダム・ルブリス・ソーン(パラレル),500,420,https://yuyu-tei.jp/sell/gcg/card/gd04/10030,5 点,5 点,2026-12-12T08:04:40+07:00
+PRICE,GD04,GD04-036,R+,ガンダムスローネアイン(パラレル),680,580,https://yuyu-tei.jp/sell/gcg/card/gd04/10049,3 点,3 点,2026-12-12T08:04:40+07:00
+PRICE,GD04,GD04-081,R+,ウッソ・エヴィン(パラレル),1480,1280,https://yuyu-tei.jp/sell/gcg/card/gd04/10105,2 点,2 点,2026-12-12T08:04:40+07:00
+PRICE,GD04,GD04-085,R+,スレッタ・マーキュリー(パラレル),7980,6980,https://yuyu-tei.jp/sell/gcg/card/gd04/10110,1 点,×,2026-12-12T08:04:40+07:00
+PRICE,GD04,GD04-089,R+,ネーナ・トリニティ(パラレル),1780,1480,https://yuyu-tei.jp/sell/gcg/card/gd04/10115,2 点,2 点,2026-12-12T08:04:40+07:00
+PRICE,GD04,GD04-038,R,ガンダムエクシア,420,320,https://yuyu-tei.jp/sell/gcg/card/gd04/10051,◯,◯,2026-12-12T08:04:40+07:00
+STOCK,GD04,GD04-052,R,ガンダムレオパルドデストロイ,×,◯,https://yuyu-tei.jp/sell/gcg/card/gd04/10069,×,◯,2026-12-12T08:04:40+07:00
+STOCK,GD04,GD04-093,R,レイ・ザ・バレル,6 点,7 点,https://yuyu-tei.jp/sell/gcg/card/gd04/10119,6 点,7 点,2026-12-12T08:04:40+07:00
+STOCK,GD04,GD04-097,R,ロラン・セアック,×,7 点,https://yuyu-tei.jp/sell/gcg/card/gd04/10125,×,7 点,2026-12-12T08:04:40+07:00
+PRICE,GD04,GD04-101,R,優しい心根,320,220,https://yuyu-tei.jp/sell/gcg/card/gd04/10130,◯,◯,2026-12-12T08:04:40+07:00
+STOCK,GD04,GD04-113,R,ダメージコントロール,×,◯,https://yuyu-tei.jp/sell/gcg/card/gd04/10145,×,◯,2026-12-12T08:04:40+07:00
+PRICE,GD04,GD04-102,U+,束の間の休息(パラレル),980,780,https://yuyu-tei.jp/sell/gcg/card/gd04/10132,7 点,7 点,2026-12-12T08:04:40+07:00
+PRICE,GD04,GD04-110,U+,出資者(パラレル),1280,980,https://yuyu-tei.jp/sell/gcg/card/gd04/10142,3 点,3 点,2026-12-12T08:04:40+07:00
+PRICE,GD04,GD03-026,SP,ガンダムデュナメス(パラレル),3480,2980,https://yuyu-tei.jp/sell/gcg/card/gd04/10166,4 点,4 点,2026-12-12T08:04:40+07:00
+STOCK,GD05,GD05-034,LR+,ガイアガンダム(パラレル),2 点,1 点,https://yuyu-tei.jp/sell/gcg/card/gd05/10051,2 点,1 点,2026-12-12T08:04:40+07:00
+STOCK,GD05,GD05-049,LR+,サザビー(パラレル),3 点,×,https://yuyu-tei.jp/sell/gcg/card/gd05/10072,3 点,×,2026-12-12T08:04:40+07:00
+STOCK,GD05,GD05-050,LR+,ガンダムエクシアリペア(パラレル),×,1 点,https://yuyu-tei.jp/sell/gcg/card/gd05/10075,×,1 点,2026-12-12T08:04:40+07:00
+STOCK,GD05,GD05-067,LR+,ウイングガンダムゼロ（EW版）(パラレル),1 点,2 点,https://yuyu-tei.jp/sell/gcg/card/gd05/10100,1 点,2 点,2026-12-12T08:04:40+07:00
+STOCK,GD05,GD05-098,R+,ヒイロ・ユイ(パラレル),3 点,5 点,https://yuyu-tei.jp/sell/gcg/card/gd05/10143,3 点,5 点,2026-12-12T08:04:40+07:00
+STOCK,GD05,GD05-129,R,アクシズ,10 点,3 点,https://yuyu-tei.jp/sell/gcg/card/gd05/10178,10 点,3 点,2026-12-12T08:04:40+07:00
+STOCK,PROMO_GD10,GD04-085,R,スレッタ・マーキュリー(新弾構築戦[GD04] 参加・優勝記念品),10 点,9 点,https://yuyu-tei.jp/sell/gcg/card/promo-gd10/10094,10 点,9 点,2026-12-12T08:04:40+07:00
+STOCK,PROMO_GD10,GD01-098,C+,エラン・ケレス（強化人士4号）(パラレル)(ショップバトル2026 SEASON3 優勝者パック),2 点,1 点,https://yuyu-tei.jp/sell/gcg/card/promo-gd10/10097,2 点,1 点,2026-12-12T08:04:40+07:00
+STOCK,PROMO_GD10,GD01-086,C,ガンダム・ルブリス(プレミアムカードコレクション01[EVX05]),1 点,5 点,https://yuyu-tei.jp/sell/gcg/card/promo-gd10/10071,1 点,5 点,2026-12-12T08:04:40+07:00
+STOCK,PROMO_ST20,ST02-010,C+,ヒイロ・ユイ(パラレル)(プレミアムグッズセット-新機動戦記ガンダムW-[PB01]),2 点,6 点,https://yuyu-tei.jp/sell/gcg/card/promo-st20/10022,2 点,6 点,2026-12-12T08:04:40+07:00
+STOCK,PROMO_ST20,ST06-009,C,アマテ・ユズリハ（マチュ）(10枚まで入れ替えOK！スタートデッキカスタムバトル！),2 点,×,https://yuyu-tei.jp/sell/gcg/card/promo-st20/10021,2 点,×,2026-12-12T08:04:40+07:00
+STOCK,RP100,RP-004,P,リソース(シャア＆ザクII(シャア・アズナブル機)),1 点,×,https://yuyu-tei.jp/sell/gcg/card/rp-100/10004,1 点,×,2026-12-12T08:04:40+07:00
+STOCK,RP100,RP-010,P,リソース(マチュ＆GQuuuuuuX(ジークアクス)),2 点,×,https://yuyu-tei.jp/sell/gcg/card/rp-100/10006,2 点,×,2026-12-12T08:04:40+07:00
+STOCK,RP100,RP-023,P,リソース(ニャアン&GFreD),2 点,×,https://yuyu-tei.jp/sell/gcg/card/rp-100/10043,2 点,×,2026-12-12T08:04:40+07:00
+STOCK,SC01,ST02-001,LR,ウイングガンダム(SC01収録)(ノーマル仕様),6 点,×,https://yuyu-tei.jp/sell/gcg/card/sc01/10004,6 点,×,2026-12-12T08:04:40+07:00
+STOCK,SC01,GD01-107,U,ファーストコンタクト(SC01収録),9 点,5 点,https://yuyu-tei.jp/sell/gcg/card/sc01/10035,9 点,5 点,2026-12-12T08:04:40+07:00
+STOCK,ST01,ST01-014,C+,予期せぬ出来事(パラレル)(ST01収録),×,3 点,https://yuyu-tei.jp/sell/gcg/card/st01/10028,×,3 点,2026-12-12T08:04:40+07:00
+STOCK,ST03,ST03-006,LR+,ザクII（シャア・アズナブル機）(パラレル),1 点,×,https://yuyu-tei.jp/sell/gcg/card/st03/10012,1 点,×,2026-12-12T08:04:40+07:00
+STOCK,ST03,ST03-011,C+,シャア・アズナブル(パラレル)(ST03収録),4 点,1 点,https://yuyu-tei.jp/sell/gcg/card/st03/10022,4 点,1 点,2026-12-12T08:04:40+07:00
+STOCK,ST04,ST04-001,LR,エールストライクガンダム(ST04収録),9 点,5 点,https://yuyu-tei.jp/sell/gcg/card/st04/10001,9 点,5 点,2026-12-12T08:04:40+07:00
+STOCK,ST08,ST08-001,LR,Ξガンダム,10 点,9 点,https://yuyu-tei.jp/sell/gcg/card/st08/10003,10 点,9 点,2026-12-12T08:04:40+07:00
+PRICE,ST09,ST09-001,LR,インパルスガンダム,420,320,https://yuyu-tei.jp/sell/gcg/card/st09/10008,◯,◯,2026-12-12T08:04:40+07:00
+STOCK,ST09,ST09-006,C,ソードインパルスガンダム,4 点,◯,https://yuyu-tei.jp/sell/gcg/card/st09/10018,4 点,◯,2026-12-12T08:04:40+07:00
+STOCK,ST11,ST11-007,C,ガンダムレオパルド,◯,8 点,https://yuyu-tei.jp/sell/gcg/card/st11/10013,◯,8 点,2026-12-12T08:04:40+07:00
+STOCK,ST12,ST12-008,C+,イフリート・シュナイド(パラレル),3 点,×,https://yuyu-tei.jp/sell/gcg/card/st12/10016,3 点,×,2026-12-12T08:04:40+07:00
+STOCK,ST13,ST13-001,LR+,キュベレイ(パラレル),1 点,×,https://yuyu-tei.jp/sell/gcg/card/st13/10002,1 点,×,2026-12-12T08:04:40+07:00
+STOCK,ST13,ST13-001,LR,キュベレイ,×,2 点,https://yuyu-tei.jp/sell/gcg/card/st13/10001,×,2 点,2026-12-12T08:04:40+07:00
+STOCK,ST13,ST13-011,C,ハマーン・カーン,◯,9 点,https://yuyu-tei.jp/sell/gcg/card/st13/10021,◯,9 点,2026-12-12T08:04:40+07:00
+STOCK,ST14,ST14-014,C,炎のモビルスーツ乗り,◯,2 点,https://yuyu-tei.jp/sell/gcg/card/st14/10027,◯,2 点,2026-12-12T08:04:40+07:00
+STOCK,GD06,GD06-002,LR+,インフィニットジャスティスガンダム(パラレル),3 点,2 点,https://yuyu-tei.jp/sell/gcg/card/gd06/10004,3 点,2 点,2026-12-12T08:04:40+07:00
+STOCK,GD06,GD06-003,LR+,GQuuuuuuX（オメガ・サイコミュ開放時）(パラレル),3 点,×,https://yuyu-tei.jp/sell/gcg/card/gd06/10007,3 点,×,2026-12-12T08:04:40+07:00
+STOCK,GD06,GD06-019,LR+,ターンX(パラレル),8 点,4 点,https://yuyu-tei.jp/sell/gcg/card/gd06/10029,8 点,4 点,2026-12-12T08:04:40+07:00
+STOCK,GD06,GD06-033,LR+,ΖΖガンダム(パラレル),4 点,2 点,https://yuyu-tei.jp/sell/gcg/card/gd06/10048,4 点,2 点,2026-12-12T08:04:40+07:00
+STOCK,GD06,GD06-034,LR+,ガンダム・バエル(パラレル),4 点,×,https://yuyu-tei.jp/sell/gcg/card/gd06/10050,4 点,×,2026-12-12T08:04:40+07:00
+STOCK,GD06,GD06-064,LR+,アルトロンガンダム（EW版）(パラレル),×,4 点,https://yuyu-tei.jp/sell/gcg/card/gd06/10094,×,4 点,2026-12-12T08:04:40+07:00
+STOCK,GD06,GD06-053,R,エグザベ専用ギャン（ハクジ装備）（GQ）,7 点,3 点,https://yuyu-tei.jp/sell/gcg/card/gd06/10079,7 点,3 点,2026-12-12T08:04:40+07:00
+STOCK,GD06,GD06-081,R,アマテ・ユズリハ（マチュ）,10 点,7 点,https://yuyu-tei.jp/sell/gcg/card/gd06/10118,10 点,7 点,2026-12-12T08:04:40+07:00
+STOCK,GD06,GD06-101,R,ガンダムが言ってる,◯,6 点,https://yuyu-tei.jp/sell/gcg/card/gd06/10144,◯,6 点,2026-12-12T08:04:40+07:00
+STOCK,GD06,GD05-129,SP,アクシズ(パラレル),1 点,×,https://yuyu-tei.jp/sell/gcg/card/gd06/10181,1 点,×,2026-12-12T08:04:40+07:00
+STOCK,GD06,GD06-006,LK,GQuuuuuuX（オメガ・サイコミュ起動時）(パラレル),6 点,2 点,https://yuyu-tei.jp/sell/gcg/card/gd06/10013,6 点,2 点,2026-12-12T08:04:40+07:00
+PRICE,GD06,GD06-036,LK,ガンダム・ヴィダール(パラレル),180,120,https://yuyu-tei.jp/sell/gcg/card/gd06/10055,5 点,5 点,2026-12-12T08:04:40+07:00
+STOCK,GD06,GD06-054,LK,GFreD(パラレル),4 点,5 点,https://yuyu-tei.jp/sell/gcg/card/gd06/10082,4 点,5 点,2026-12-12T08:04:40+07:00
+STOCK,EXRP100,EXRP-002,P,EXリソース(ラクス・クライン),1 点,×,https://yuyu-tei.jp/sell/gcg/card/exrp-100/10002,1 点,×,2026-12-12T08:04:40+07:00
+STOCK,LIMITED1,ST01-001,LR,ガンダム(リミテッドBOX Ver.β収録),3 点,2 点,https://yuyu-tei.jp/sell/gcg/card/limited1.0/10001,3 点,2 点,2026-12-12T08:04:40+07:00
+PRICE,RETO,R-002,C++,リソース(パラレル),1980,1780,https://yuyu-tei.jp/sell/gcg/card/reto/10017,2 点,2 点,2026-12-12T08:04:40+07:00
+PRICE,RETO,R-025,C++,リソース(GFreD)(パラレル),780,680,https://yuyu-tei.jp/sell/gcg/card/reto/10074,2 点,2 点,2026-12-12T08:04:40+07:00
+PRICE,RETO,EXB-002,C+,EXベース(パラレル),2480,1480,https://yuyu-tei.jp/sell/gcg/card/reto/10086,×,×,2026-12-12T08:04:40+07:00
+PRICE,RETO,EXR-002,C+,EXリソース(パラレル),7980,4980,https://yuyu-tei.jp/sell/gcg/card/reto/10088,1 点,×,2026-12-12T08:04:40+07:00
+PRICE,RETO,R-030,C+,リソース(パラレル),3480,2480,https://yuyu-tei.jp/sell/gcg/card/reto/10084,1 点,1 点,2026-12-12T08:04:40+07:00
+STOCK,RETO,R-030,C,リソース,◯,9 点,https://yuyu-tei.jp/sell/gcg/card/reto/10083,◯,9 点,2026-12-12T08:04:40+07:00
+STOCK,RETO,T-007,C,ザクII,◯,10 点,https://yuyu-tei.jp/sell/gcg/card/reto/10010,◯,10 点,2026-12-12T08:04:40+07:00
+STOCK,RETO,T-008,C,エールストライクガンダム,8 点,7 点,https://yuyu-tei.jp/sell/gcg/card/reto/10011,8 点,7 点,2026-12-12T08:04:40+07:00
+STOCK,RETO,T-009,C,ランチャーストライクガンダム,5 点,4 点,https://yuyu-tei.jp/sell/gcg/card/reto/10012,5 点,4 点,2026-12-12T08:04:40+07:00
+STOCK,RETO,T-010,C,ソードストライクガンダム,8 点,7 点,https://yuyu-tei.jp/sell/gcg/card/reto/10013,8 点,7 点,2026-12-12T08:04:40+07:00
