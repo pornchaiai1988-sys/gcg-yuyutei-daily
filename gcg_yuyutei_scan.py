@@ -60,6 +60,11 @@ def make_session():
     return s
 
 
+def is_challenge(html):
+    return any(marker in html.lower() for marker in (
+        "/recaptcha/challengepage/", "recaptchachallengepageui"))
+
+
 def robots_ok(url, rp):
     try:
         return rp.can_fetch(UA, url)
@@ -270,18 +275,19 @@ def main():
 
     session = make_session()
     rp = urllib.robotparser.RobotFileParser()
+    blocked = None
     try:
         rr = session.get(BASE + "/robots.txt", timeout=20)
-        if rr.status_code == 200:
+        if is_challenge(rr.text):
+            blocked = "RECAPTCHA_ROBOTS"
+        elif rr.status_code == 200:
             rp.parse(rr.text.splitlines())
-        elif 400 <= rr.status_code < 500:
+        elif rr.status_code in (404, 410):
             rp.parse([])            # no robots.txt => nothing disallowed
         else:
-            print(f"Warning: robots.txt returned HTTP {rr.status_code}; continuing carefully")
-            rp.parse([])
+            blocked = f"ROBOTS_HTTP_{rr.status_code}"
     except Exception as e:
-        print(f"Warning: could not read robots.txt ({type(e).__name__}); continuing carefully")
-        rp.parse([])
+        blocked = f"ROBOTS_ERROR_{type(e).__name__}"
     out_rows, log, unknown = [], [], set()
     dump = Path(args.outdir) / "html_dump"
     if args.save_html:
@@ -289,6 +295,11 @@ def main():
 
     for r in reg:
         key, url = r["source_set"], r["listing_url_candidate"]
+        if blocked:
+            log.append((key, blocked, 0, 0))
+            print(f"{key}: {blocked} (no listing request)")
+            continue
+        category_rows = []
         status, pages, got = "OK", 0, 0
         queue, done = [url], set()
         while queue and pages < 20:
@@ -302,7 +313,12 @@ def main():
                 resp = fetch(session, u, args.delay)
             except Exception as e:
                 status = f"ERROR:{type(e).__name__}"; break
+            if is_challenge(resp.text):
+                status = "RECAPTCHA_LISTING"
+                blocked = "SKIPPED_AFTER_RECAPTCHA"
+                break
             if resp.status_code in (403, 429):
+                blocked = f"SKIPPED_AFTER_HTTP_{resp.status_code}"
                 status = f"ACCESS_BLOCKED_{resp.status_code}"; break
             if resp.status_code != 200:
                 status = f"HTTP_{resp.status_code}"; break
@@ -314,10 +330,17 @@ def main():
             rows, nxt, slugs = parse_page(resp.text, u, key)
             unknown |= {s for s in slugs if s not in known_slugs and s not in ("new", "sale")}
             got += len(rows)
-            out_rows += rows
+            if not rows:
+                status = "PARSED_ZERO_ROWS(check --save-html)"
+                break
+            category_rows.extend(rows)
             queue += [n for n in nxt if n not in done]
         if status == "OK" and got == 0:
             status = "PARSED_ZERO_ROWS(check --save-html)"
+        if status == "OK" and any(link not in done for link in queue):
+            status = "INCOMPLETE_PAGINATION"
+        if status == "OK":
+            out_rows.extend(category_rows)
         log.append((key, status, pages, got))
         print(f"{key:12s} {status:34s} pages={pages} cards={got}")
 
